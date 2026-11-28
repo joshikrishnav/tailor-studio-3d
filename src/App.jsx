@@ -27,7 +27,7 @@ function Mannequin({jacket,shirt,trousers}){
 
 export default function App(){
  const [jacket,setJacket]=useState(palette[0].value),[shirt,setShirt]=useState("#f4f0e8"),[trousers,setTrousers]=useState("#283344"),[showJacket,setShowJacket]=useState(true),[saved,setSaved]=useState(false),[designName,setDesignName]=useState("My custom suit");
- const paletteControl=(label,value,setter)=><section className="control"><div className="control-head"><span>{label}</span><small>{palette.find(p=>p.value===value)?.name||"Custom"}</small></div><div className="swatches">{palette.map(p=><button key={p.value} title={p.name} aria-label={p.name} className={value===p.value?"swatch active":"swatch"} style={{background:p.value}} onClick={()=>setter(p.value}/>)}</div></section>;
+ const paletteControl=(label,value,setter)=><section className="control"><div className="control-head"><span>{label}</span><small>{palette.find(p=>p.value===value)?.name||"Custom"}</small></div><div className="swatches">{palette.map(p=><button key={p.value} title={p.name} aria-label={p.name} className={value===p.value?"swatch active":"swatch"} style={{background:p.value}} onClick={()=>setter(p.value)}/>)}</div></section>;
  return <main className="app-shell">
   <header><a className="brand" href="#"><span className="brand-mark">T</span> TAILOR<span>STUDIO</span><sup>BETA</sup></a><div className="header-note">3D CUSTOM FIT EXPERIENCE</div></header>
   <div className="workspace"><section className="preview">
